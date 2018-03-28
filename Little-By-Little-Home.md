@@ -21,11 +21,8 @@
 ***
 
 ## **_3. Role_**
-
-
-
+![](https://user-images.githubusercontent.com/32705138/38012812-63253dc6-3252-11e8-93d4-4cc178b57bf4.JPG)
 ***
-
 ## **_4. Timeline_**
 ![](https://user-images.githubusercontent.com/32705138/38011728-2380fc36-324e-11e8-822d-d25b51b6c658.jpg)
 ***
