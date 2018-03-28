@@ -1,9 +1,17 @@
 ***
 # **Little By Little**<br>
-![](https://user-images.githubusercontent.com/32705138/38012424-f9ac2e0a-3250-11e8-9403-b479524165c0.JPG)
+![](https://user-images.githubusercontent.com/32705138/38039617-2e2de154-329d-11e8-947d-196f85b0957c.JPG)
 ***
 ## **_1. Motivation_**
-
+![](https://user-images.githubusercontent.com/32705138/38039987-0c811354-329e-11e8-957c-944d897a6f29.png)<br>
+> Today, modern people are very busy.<br>So, they live busy lives and miss the chance to look back on their inner self.<br>
+Our apps are emotional diaries that target these people.
+***
+![](https://user-images.githubusercontent.com/32705138/38040804-d8e5a9ea-329f-11e8-8dd1-a7a22ddc58d2.JPG)
+> We can look back and heal the inner thoughts as we keep a diary or read a book.
+***
+![](https://user-images.githubusercontent.com/32705138/38040806-d9d3c76a-329f-11e8-9d2c-55f9fc1becf3.JPG)<br>
+> So, we plan to make a diary application based on the key words of record and emotional.
 ***
 
 
@@ -21,8 +29,8 @@
 ***
 
 ## **_3. Role_**
-![](https://user-images.githubusercontent.com/32705138/38012812-63253dc6-3252-11e8-93d4-4cc178b57bf4.JPG)
+![](https://user-images.githubusercontent.com/32705138/38039612-2c40697a-329d-11e8-8063-0de74ee6881e.jpg)
 ***
 ## **_4. Timeline_**
-![](https://user-images.githubusercontent.com/32705138/38011728-2380fc36-324e-11e8-822d-d25b51b6c658.jpg)
+![](https://user-images.githubusercontent.com/32705138/38039615-2d2e1a08-329d-11e8-9bb3-a16e15162245.jpg)
 ***
